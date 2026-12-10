@@ -1,9 +1,9 @@
 cask "quesma-shipper" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.0.0-147.6707b8a3c867"
-  sha256 arm:   "766d963debaac4416e51c068ad900c1eecd65ac5096bd0ebb8cf7e407526f232",
-         intel: "accf95ebfed4d511ebb90fb70a6018f1bc57c421701bf39ed40661ee6e8e471a"
+  version "1.0.0-148.c026faf33925"
+  sha256 arm:   "25a14338b3b7dba0a7e958cabd1ec83982e75c1d1b90d6ce9e7d1c7436d1a3da",
+         intel: "311017e3c70c959978b895f0f874855818303f3f88967b7473931cc66ab54ce7"
 
   url "https://updates.quesma.dev/targets/#{sha256}.quesma-shipper-darwin-#{arch}"
   name "Quesma Shipper"
